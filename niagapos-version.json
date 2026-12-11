@@ -1,0 +1,10 @@
+{
+  "latestVersionCode": 2,
+  "latestVersionName": "1.1",
+  "minVersionCode": 1,
+  "forceUpdate": false,
+  "showPopup": true,
+  "title": "Pembaruan tersedia",
+  "message": "Perbaikan bug dan fitur baru. Silakan perbarui aplikasi.",
+  "downloadUrl": ""
+}
